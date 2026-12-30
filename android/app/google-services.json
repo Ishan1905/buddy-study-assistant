@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "674271075165",
+    "project_id": "buddy-study-assistant-ishan",
+    "storage_bucket": "buddy-study-assistant-ishan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674271075165:android:c4d90ff5993300effbe6b4",
+        "android_client_info": {
+          "package_name": "com.studybuddy.study_buddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDln6r3wVJEFtMb2B9CI_eREOeECIvbPvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
